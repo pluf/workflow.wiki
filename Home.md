@@ -14,7 +14,7 @@ Then, require the vendor/autoload.php file to enable the autoloading mechanism p
 
 The workflow component gives you an object oriented way to define a process or a life cycle that your Pluf object goes through. Each step or stage in the process is called a place. You do also define transitions that describe the action to get from one place to another.
 
-[[https://github.com/pluf/workflow/master/images/octocat.png|alt=octocat]]
+[[https://github.com/pluf/workflow/blob/develop/images/state-machine.png|alt=state machine]]
 
 A set of places and transitions creates a definition. A workflow needs a Definition and a way to write the states to the objects (i.e. an instance of a Pluf_Model).
 
