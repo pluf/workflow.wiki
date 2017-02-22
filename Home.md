@@ -63,6 +63,6 @@ When you have configured a Registry with your workflows, you may use it as follo
 
 ## Learn more
 
-* How to Dump Workflows
-* Workflows as State Machines
-* How to Use the Workflow
+* [[How to Dump Workflows]]
+* [[Workflows as State Machines]]
+* [[How to Use the Workflow]]
